@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/13Yfg14j8sKzkC40s">
+  <a href="https://share.google/mfupMnTXXymDBb4bB">
     <img src="https://img.shields.io/badge/ACCESS_STREAM-9C27B0?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9C27B0" alt="Access Stream" />
   </a>
 </div>
@@ -246,14 +246,14 @@ Yes, we use AES-256 encryption for all connection protocols.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/13Yfg14j8sKzkC40s">
+  <a href="https://share.google/mfupMnTXXymDBb4bB">
     <img src="https://img.shields.io/badge/GET_STARTED-9C27B0?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9C27B0" alt="Get Started" />
   </a>
 </div>
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/13Yfg14j8sKzkC40s">
+  <a href="https://share.google/mfupMnTXXymDBb4bB">
     <img src="https://img.shields.io/badge/PREMIUM_ACCESS-9C27B0?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9C27B0" alt="Premium Access" />
   </a>
 </div>
